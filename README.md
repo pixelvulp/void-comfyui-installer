@@ -1,3 +1,5 @@
+# this is depreciated. use comfyui-installer
+
 # ComfyUI GUI Installer for Void Linux
 
 ## What it does
